@@ -1,0 +1,149 @@
+[
+    {
+        "id": "1",
+        "prediction": "No Churn",
+        "probability": 2.0,
+        "risk_level": "Low",
+        "timestamp": "2026-03-29T15:49:24.837830"
+    },
+    {
+        "id": "2",
+        "prediction": "No Churn",
+        "probability": 10.0,
+        "risk_level": "Low",
+        "timestamp": "2026-03-29T15:54:22.600877"
+    },
+    {
+        "id": "3",
+        "prediction": "No Churn",
+        "probability": 36.0,
+        "risk_level": "Low",
+        "timestamp": "2026-03-29T15:54:28.651006"
+    },
+    {
+        "id": "4",
+        "prediction": "Churn",
+        "probability": 87.0,
+        "risk_level": "High",
+        "timestamp": "2026-03-29T16:02:07.310971"
+    },
+    {
+        "id": "5",
+        "prediction": "Churn",
+        "probability": 87.0,
+        "risk_level": "High",
+        "timestamp": "2026-03-29T16:10:43.599606"
+    },
+    {
+        "id": "6",
+        "prediction": "No Churn",
+        "probability": 2.0,
+        "risk_level": "Low",
+        "timestamp": "2026-03-29T16:14:25.619464"
+    },
+    {
+        "id": "7",
+        "prediction": "No Churn",
+        "probability": 2.0,
+        "risk_level": "Low",
+        "timestamp": "2026-03-30T03:44:34.752427"
+    },
+    {
+        "id": "8",
+        "prediction": "No Churn",
+        "probability": 35.0,
+        "risk_level": "Low",
+        "timestamp": "2026-03-30T03:45:55.224793"
+    },
+    {
+        "id": "9",
+        "prediction": "No Churn",
+        "probability": 10.0,
+        "risk_level": "Low",
+        "timestamp": "2026-03-30T03:47:05.621133"
+    },
+    {
+        "id": "10",
+        "prediction": "No Churn",
+        "probability": 10.0,
+        "risk_level": "Low",
+        "timestamp": "2026-03-30T03:47:14.205711"
+    },
+    {
+        "id": "11",
+        "prediction": "Churn",
+        "probability": 100.0,
+        "risk_level": "High",
+        "timestamp": "2026-03-30T03:47:39.230017"
+    },
+    {
+        "id": "12",
+        "prediction": "Churn",
+        "probability": 100.0,
+        "risk_level": "High",
+        "timestamp": "2026-03-30T04:15:35.752777"
+    },
+    {
+        "id": "13",
+        "prediction": "No Churn",
+        "probability": 11.0,
+        "risk_level": "Low",
+        "timestamp": "2026-03-30T04:16:05.961075"
+    },
+    {
+        "id": "14",
+        "prediction": "No Churn",
+        "probability": 24.0,
+        "risk_level": "Low",
+        "timestamp": "2026-03-30T04:16:13.132132"
+    },
+    {
+        "id": "15",
+        "prediction": "No Churn",
+        "probability": 19.0,
+        "risk_level": "Low",
+        "timestamp": "2026-03-30T04:16:21.371911"
+    },
+    {
+        "id": "16",
+        "prediction": "No Churn",
+        "probability": 18.0,
+        "risk_level": "Low",
+        "timestamp": "2026-03-30T04:16:27.449277"
+    },
+    {
+        "id": "17",
+        "prediction": "No Churn",
+        "probability": 2.0,
+        "risk_level": "Low",
+        "timestamp": "2026-03-30T04:53:46.110367"
+    },
+    {
+        "id": "18",
+        "prediction": "No Churn",
+        "probability": 2.0,
+        "risk_level": "Low",
+        "timestamp": "2026-03-30T07:00:28.696213"
+    },
+    {
+        "id": "19",
+        "prediction": "No Churn",
+        "probability": 2.0,
+        "risk_level": "Low",
+        "timestamp": "2026-03-30T07:00:30.900275"
+    },
+    {
+        "id": "20",
+        "prediction": "No Churn",
+        "probability": 2.0,
+        "risk_level": "Low",
+        "timestamp": "2026-03-30T07:13:35.579794"
+    },
+    {
+        "id": "21",
+        "prediction": "Churn",
+        "probability": 99.0,
+        "risk_level": "High",
+        "timestamp": "2026-03-30T07:14:10.731186"
+    }
+]
